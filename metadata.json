@@ -1,0 +1,6 @@
+{
+  "name": "스타서 (STAR-SEO)",
+  "description": "내 이력과 채용공고를 STAR 기법으로 분석해 맞춤형 자기소개서를 자동 도출하고 완성하는 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
